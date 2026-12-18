@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="lineGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#4facfe" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00f2fe" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="lineGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7b2ff7" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#f107a3" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7b2ff7" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e2d4d" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+
+  <!-- Ambient Glowing Orbs (Background Layer) -->
+  <circle cx="180" cy="70" r="90" fill="#00f2fe" opacity="0.06">
+    <animate attributeName="r" values="85;105;85" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="250" r="110" fill="#7b2ff7" opacity="0.08">
+    <animate attributeName="r" values="100;125;100" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Dynamic Interconnect Fiber Paths (Background Layer) -->
+  <g fill="none" stroke-width="2">
+    <path id="path1" d="M 60 250 C 260 250, 320 70, 600 70 C 880 70, 940 250, 1140 250" stroke="url(#lineGrad1)"/>
+    <path id="path2" d="M 60 80 C 280 80, 360 260, 600 260 C 840 260, 920 80, 1140 80" stroke="url(#lineGrad2)"/>
+    <path id="path3" d="M 60 160 L 1140 160" stroke="#38bdf8" stroke-opacity="0.2" stroke-dasharray="6 6"/>
+  </g>
+
+  <!-- Animated Data Packets -->
+  <circle r="4.5" fill="#00f2fe" filter="url(#glow)">
+    <animateMotion dur="4.5s" repeatCount="indefinite" path="M 60 250 C 260 250, 320 70, 600 70 C 880 70, 940 250, 1140 250"/>
+  </circle>
+  <circle r="4" fill="#f107a3" filter="url(#glow)">
+    <animateMotion dur="5.5s" repeatCount="indefinite" path="M 1140 80 C 920 80, 840 260, 600 260 C 360 260, 280 80, 60 80"/>
+  </circle>
+  <circle r="3.5" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="3.8s" repeatCount="indefinite" path="M 60 160 L 1140 160"/>
+  </circle>
+
+  <!-- Edge PoP / Cloud Nodes -->
+  <g fill="#0f172a" stroke="#38bdf8" stroke-width="2">
+    <circle cx="60" cy="160" r="8">
+      <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1140" cy="160" r="8">
+      <animate attributeName="stroke-opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="60" cy="250" r="6" stroke="#00f2fe"/>
+    <circle cx="1140" cy="250" r="6" stroke="#00f2fe"/>
+    <circle cx="60" cy="80" r="6" stroke="#f107a3"/>
+    <circle cx="1140" cy="80" r="6" stroke="#f107a3"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle Backdrop (Ensures 100% Readability) -->
+  <rect x="140" y="76" width="920" height="168" rx="16" fill="#0a0f1e" fill-opacity="0.78" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.2"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+    Awesome Direct Cloud Network Interconnect
+  </text>
+  <text x="600" y="178" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#94a3b8" letter-spacing="0.4">
+    Private Cloud Peering • NaaS • BGP Routing Daemons • Multi-Cloud Transit • Encrypted Fabrics
+  </text>
+
+  <!-- Foreground Feature Pills -->
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="275" y="200" width="125" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="337" y="217" fill="#38bdf8">Layer 1/2/3 Circuits</text>
+
+    <rect x="415" y="200" width="120" height="26" rx="13" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="475" y="217" fill="#a5b4fc">BGP / RPKI / BFD</text>
+
+    <rect x="550" y="200" width="120" height="26" rx="13" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5"/>
+    <text x="610" y="217" fill="#d8b4fe">Multi-Cloud NaaS</text>
+
+    <rect x="685" y="200" width="125" height="26" rx="13" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="747" y="217" fill="#6ee7b7">DPDK / VPP / eBPF</text>
+
+    <rect x="825" y="200" width="105" height="26" rx="13" fill="#1e293b" stroke="#f472b6" stroke-opacity="0.5"/>
+    <text x="877" y="217" fill="#f9a8d4">WireGuard / IPsec</text>
+  </g>
+</svg>
