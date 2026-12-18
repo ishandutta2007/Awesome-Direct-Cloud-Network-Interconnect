@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Network Interconnect (CNI)](https://cloudflare.com)**  
-
-  Direct physical or virtual partner interconnection linking on-premises networks directly to Cloudflare's global Anycast edge across 300+ cities for lower latency, private peering, and inline DDoS protection.
-
-
-
-- **[Megaport](https://megaport.com)**  
-
-  On-demand Network-as-a-Service (NaaS) platform enabling software-defined Layer 2/Layer 3 interconnections and Megaport Cloud Routers (MCR) between colocation datacenters and major cloud providers.
-
-
-
-- **[Equinix Fabric](https://equinix.com)**  
-
-  Software-defined interconnection platform connecting physical colocation infrastructure, network edge virtual devices, and cloud on-ramps globally via API or portal.
-
-
-
-- **[PacketFabric](https://packetfabric.com)**  
-
-  Cloud-scale Network-as-a-Service (NaaS) backbone offering instant provisioning of dedicated point-to-point circuits, hybrid cloud interconnects, and multi-cloud routing.
-
-
-
-- **[Console Connect (PCCW Global)](https://consoleconnect.com)**  
-
-  Automated software-defined interconnection platform built on a global Tier 1 IP network providing direct Layer 2/Layer 3 links to cloud providers, IXPs, and enterprise datacenters.
-
-
-
-- **[AWS Direct Connect](https://amazon.com)**  
-
-  Dedicated private fiber connectivity establishing direct BGP peering from on-premises routers or colocation cages into AWS Direct Connect Gateways, Transit Gateways, and VPCs.
-
-
-
-- **[Google Cloud Interconnect (Dedicated & Partner)](https://google.com)**  
-
-  Enterprise private connectivity extending on-premises networks directly into Google's global network edge via 10 Gbps or 100 Gbps Dedicated Interconnects or Partner Interconnects.
-
-
-
-- **[Microsoft Azure ExpressRoute](https://microsoft.com)**  
-
-  Private connectivity service linking on-premises networks into Microsoft Azure and Microsoft 365 over dedicated, redundant Layer 3 BGP circuits.
-
-
-
-- **[Alkira](https://alkira.com)**  
-
-  Network Infrastructure-as-a-Service (NIaaS) platform delivering a unified multi-cloud network backbone with integrated routing, segmentation, firewalling, and Direct Connect/ExpressRoute on-ramps.
-
-
-
-- **[Aviatrix](https://aviatrix.com)**  
-
-  Cloud networking and security platform providing an encrypted, high-throughput multi-cloud transit architecture with centralized BGP control, visibility, and deterministic routing.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Network Interconnect (CNI)](https://cloudflare.com)** | Direct physical or virtual partner interconnection linking on-premises networks directly to Cloudflare's global Anycast edge across 300+ cities for lower latency, private peering, and inline DDoS protection. | $0/mo port fee (requires Cloudflare Enterprise plan) | No self-serve free tier; CNI ports are $0 for Enterprise customers (third-party cross-connect/partner fees still apply) |
+| **[Megaport](https://megaport.com)** | On-demand Network-as-a-Service (NaaS) platform enabling software-defined Layer 2/Layer 3 interconnections and Megaport Cloud Routers (MCR) between colocation datacenters and major cloud providers. | ~$500–$615/mo for a 1 Gbps Port (month-to-month) | Portal account & pricing calculator are free; occasional 30-day promotional trials for Port/MCR via partners/AWS Marketplace (no permanent free tier) |
+| **[Equinix Fabric](https://equinix.com)** | Software-defined interconnection platform connecting physical colocation infrastructure, network edge virtual devices, and cloud on-ramps globally via API or portal. | ~$500–$1,000+/mo for a 1G/10G physical port (12-mo min); VCs from ~$50–$150/mo (50 Mbps–1 Gbps) | No permanent free tier for physical ports; 3-month promotional trials available on select add-ons (e.g., Internet Access over Fabric) and lab/trial tiers for Fabric Cloud Router |
+| **[PacketFabric](https://packetfabric.com)** | Cloud-scale Network-as-a-Service (NaaS) backbone offering instant provisioning of dedicated point-to-point circuits, hybrid cloud interconnects, and multi-cloud routing. | ~$325–$400/mo for a 1 Gbps port (month-to-month; ~$178.75/mo on 36-mo term) | Free portal registration, pricing/bandwidth calculators, and API/Terraform sandbox (no free live circuits) |
+| **[Console Connect (PCCW Global)](https://consoleconnect.com)** | Automated software-defined interconnection platform built on a global Tier 1 IP network providing direct Layer 2/Layer 3 links to cloud providers, IXPs, and enterprise datacenters. | Pay-as-you-go (daily/weekly/monthly) via portal calculator; requires Access Port | Free portal account, live pricing calculator, and guided platform demos (no free tier for live network ports) |
+| **[AWS Direct Connect](https://amazon.com)** | Dedicated private fiber connectivity establishing direct BGP peering from on-premises routers or colocation cages into AWS Direct Connect Gateways, Transit Gateways, and VPCs. | ~$0.03/hr for 50 Mbps Hosted Connection; $0.30/hr (~$219/mo) for 1 Gbps Dedicated Port | No AWS Free Tier; port-hour billing starts upon provisioning (or 90 days after request) |
+| **[Google Cloud Interconnect (Dedicated & Partner)](https://google.com)** | Enterprise private connectivity extending on-premises networks directly into Google's global network edge via 10 Gbps or 100 Gbps Dedicated Interconnects or Partner Interconnects. | $0.10/hr (~$72–$73/mo) for a 50 Mbps–10 Gbps VLAN attachment | No free tier for Interconnect ports or VLAN attachments; Cloud Router BGP management is free & first 3 Network Connectivity Center spokes have $0 spoke-hour fee |
+| **[Microsoft Azure ExpressRoute](https://microsoft.com)** | Private connectivity service linking on-premises networks into Microsoft Azure and Microsoft 365 over dedicated, redundant Layer 3 BGP circuits. | $0/mo base port fee for ExpressRoute Local (metered egress ~$0.025–$0.05+/GB); ~$55–$300+/mo for Standard circuit | No permanent free tier; new Azure accounts can apply standard $200 / 30-day Azure free trial credits toward ExpressRoute charges |
+| **[Alkira](https://alkira.com)** | Network Infrastructure-as-a-Service (NIaaS) platform delivering a unified multi-cloud network backbone with integrated routing, segmentation, firewalling, and Direct Connect/ExpressRoute on-ramps. | Pay-as-you-go consumption pricing (billed per CXP, connector, and bandwidth; no long-term commit required) | No self-service free trial; evaluations offered via guided technical demos and custom Proof of Concept (PoC) sandboxes |
+| **[Aviatrix](https://aviatrix.com)** | Cloud networking and security platform providing an encrypted, high-throughput multi-cloud transit architecture with centralized BGP control, visibility, and deterministic routing. | ~$0.01/hr per Aviatrix Base Unit (ABU); ~$0.14–$0.70/hr for gateway/tunnel components on AWS Marketplace | 30-day free trial license on AWS Marketplace for up to 10 Aviatrix Gateways (underlying AWS EC2/networking costs still apply) |
 
 
 
