@@ -4,7 +4,7 @@
 
 <p>
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Direct-Cloud-Network-Interconnect/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Direct-Cloud-Network-Interconnect?style=flat-square" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Direct-Cloud-Network-Interconnect/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Direct-Cloud-Network-Interconnect?style=flat-square" alt="GitHub_Stars"/></a>
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -63,64 +63,64 @@ The global **Network-as-a-Service (NaaS)** market is valued at **$34.58B–$39.9
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Tailscale](https://github.com/tailscale/tailscale)** [![GitHub stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+- **[Tailscale](https://github.com/tailscale/tailscale)** [![GitHub_Stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
   Zero-config WireGuard-based mesh VPN and subnet router enabling encrypted, direct peer-to-peer connectivity across on-premises networks and multi-cloud VPCs.
 
-- **[Cilium](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+- **[Cilium](https://github.com/cilium/cilium)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
   eBPF-based networking, observability, and security platform for Kubernetes with native BGP control plane, ClusterMesh, and high-performance cloud-native routing.
 
-- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Leading open-source IPAM and DCIM source of truth for documenting cross-connects, fiber patch panels, ASNs, and cloud interconnect VLANs.
 
-- **[SoftEther VPN](https://github.com/SoftEtherVPN/SoftEtherVPN)** [![GitHub stars](https://img.shields.io/github/stars/SoftEtherVPN/SoftEtherVPN?style=social&color=white)](https://github.com/SoftEtherVPN/SoftEtherVPN/stargazers)  
+- **[SoftEther VPN](https://github.com/SoftEtherVPN/SoftEtherVPN)** [![GitHub_Stars](https://img.shields.io/github/stars/SoftEtherVPN/SoftEtherVPN?style=social&color=white)](https://github.com/SoftEtherVPN/SoftEtherVPN/stargazers)  
   Multi-protocol open-source VPN and virtual Layer 2 Ethernet bridging software capable of extending Layer 2 segments into cloud environments.
 
-- **[iperf3](https://github.com/esnet/iperf)** [![GitHub stars](https://img.shields.io/github/stars/esnet/iperf?style=social&color=white)](https://github.com/esnet/iperf/stargazers)  
+- **[iperf3](https://github.com/esnet/iperf)** [![GitHub_Stars](https://img.shields.io/github/stars/esnet/iperf?style=social&color=white)](https://github.com/esnet/iperf/stargazers)  
   Industry-standard open-source network throughput, jitter, and packet-loss benchmarking tool for certifying dedicated cloud interconnect circuits.
 
-- **[Katran](https://github.com/facebookincubator/katran)** [![GitHub stars](https://img.shields.io/github/stars/facebookincubator/katran?style=social&color=white)](https://github.com/facebookincubator/katran/stargazers)  
+- **[Katran](https://github.com/facebookincubator/katran)** [![GitHub_Stars](https://img.shields.io/github/stars/facebookincubator/katran?style=social&color=white)](https://github.com/facebookincubator/katran/stargazers)  
   High-performance, XDP/eBPF-powered Layer 4 load balancer and packet forwarder built by Meta for scalable edge and interconnect topologies.
 
-- **[OPNsense](https://github.com/opnsense/core)** [![GitHub stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
+- **[OPNsense](https://github.com/opnsense/core)** [![GitHub_Stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
   Open-source FreeBSD-based firewall and edge routing platform supporting FRRouting (BGP/OSPF/BFD), WireGuard, IPsec, and CARP high availability for hybrid cloud gateways.
 
-- **[DPDK (Data Plane Development Kit)](https://github.com/DPDK/dpdk)** [![GitHub stars](https://img.shields.io/github/stars/DPDK/dpdk?style=social&color=white)](https://github.com/DPDK/dpdk/stargazers)  
+- **[DPDK (Data Plane Development Kit)](https://github.com/DPDK/dpdk)** [![GitHub_Stars](https://img.shields.io/github/stars/DPDK/dpdk?style=social&color=white)](https://github.com/DPDK/dpdk/stargazers)  
   Linux Foundation open-source libraries and NIC drivers enabling kernel-bypass packet processing for deterministic, line-rate cloud interconnect routers.
 
-- **[FRRouting (FRR)](https://github.com/FRRouting/frr)** [![GitHub stars](https://img.shields.io/github/stars/FRRouting/frr?style=social&color=white)](https://github.com/FRRouting/frr/stargazers)  
+- **[FRRouting (FRR)](https://github.com/FRRouting/frr)** [![GitHub_Stars](https://img.shields.io/github/stars/FRRouting/frr?style=social&color=white)](https://github.com/FRRouting/frr/stargazers)  
   Flagship open-source IP routing protocol suite for Linux and Unix implementing BGP, OSPF, IS-IS, BFD, EVPN, and VRF—widely used as the core BGP peering engine for cloud interconnect gateways.
 
-- **[GoBGP](https://github.com/osrg/gobgp)** [![GitHub stars](https://img.shields.io/github/stars/osrg/gobgp?style=social&color=white)](https://github.com/osrg/gobgp/stargazers)  
+- **[GoBGP](https://github.com/osrg/gobgp)** [![GitHub_Stars](https://img.shields.io/github/stars/osrg/gobgp?style=social&color=white)](https://github.com/osrg/gobgp/stargazers)  
   Modern open-source BGP implementation written in Go featuring native gRPC/REST APIs for programmatic prefix advertisement, traffic engineering, and automated failover.
 
-- **[Open vSwitch (OVS)](https://github.com/openvswitch/ovs)** [![GitHub stars](https://img.shields.io/github/stars/openvswitch/ovs?style=social&color=white)](https://github.com/openvswitch/ovs/stargazers)  
+- **[Open vSwitch (OVS)](https://github.com/openvswitch/ovs)** [![GitHub_Stars](https://img.shields.io/github/stars/openvswitch/ovs?style=social&color=white)](https://github.com/openvswitch/ovs/stargazers)  
   Production-grade open-source multilayer virtual switch and network virtualization control plane supporting VXLAN, Geneve, GRE tunnels, and software-defined cloud backbones.
 
-- **[strongSwan](https://github.com/strongswan/strongswan)** [![GitHub stars](https://img.shields.io/github/stars/strongswan/strongswan?style=social&color=white)](https://github.com/strongswan/strongswan/stargazers)  
+- **[strongSwan](https://github.com/strongswan/strongswan)** [![GitHub_Stars](https://img.shields.io/github/stars/strongswan/strongswan?style=social&color=white)](https://github.com/strongswan/strongswan/stargazers)  
   Enterprise-grade open-source IPsec-based VPN solution widely used for encrypted site-to-site cloud interconnects and BGP-over-IPsec tunnels.
 
-- **[SONiC (Software for Open Networking in the Cloud)](https://github.com/sonic-net/SONiC)** [![GitHub stars](https://img.shields.io/github/stars/sonic-net/SONiC?style=social&color=white)](https://github.com/sonic-net/SONiC/stargazers)  
+- **[SONiC (Software for Open Networking in the Cloud)](https://github.com/sonic-net/SONiC)** [![GitHub_Stars](https://img.shields.io/github/stars/sonic-net/SONiC?style=social&color=white)](https://github.com/sonic-net/SONiC/stargazers)  
   Linux-based open-source network operating system initiated by Microsoft for bare-metal datacenter switches and cloud interconnect border routers.
 
-- **[Submariner](https://github.com/submariner-io/submariner)** [![GitHub stars](https://img.shields.io/github/stars/submariner-io/submariner?style=social&color=white)](https://github.com/submariner-io/submariner/stargazers)  
+- **[Submariner](https://github.com/submariner-io/submariner)** [![GitHub_Stars](https://img.shields.io/github/stars/submariner-io/submariner?style=social&color=white)](https://github.com/submariner-io/submariner/stargazers)  
   CNCF open-source tool enabling direct, encrypted Layer 3 networking and cross-cluster service discovery between Kubernetes clusters across different cloud providers and datacenters.
 
-- **[ExaBGP](https://github.com/Exa-Networks/exabgp)** [![GitHub stars](https://img.shields.io/github/stars/Exa-Networks/exabgp?style=social&color=white)](https://github.com/Exa-Networks/exabgp/stargazers)  
+- **[ExaBGP](https://github.com/Exa-Networks/exabgp)** [![GitHub_Stars](https://img.shields.io/github/stars/Exa-Networks/exabgp?style=social&color=white)](https://github.com/Exa-Networks/exabgp/stargazers)  
   Programmable Python BGP engine allowing network automation controllers and health-check scripts to dynamically inject or withdraw interconnect routes in real time.
 
-- **[WireGuard](https://github.com/WireGuard/wireguard-linux)** [![GitHub stars](https://img.shields.io/github/stars/WireGuard/wireguard-linux?style=social&color=white)](https://github.com/WireGuard/wireguard-linux/stargazers)  
+- **[WireGuard](https://github.com/WireGuard/wireguard-linux)** [![GitHub_Stars](https://img.shields.io/github/stars/WireGuard/wireguard-linux?style=social&color=white)](https://github.com/WireGuard/wireguard-linux/stargazers)  
   Fast, modern, and lean kernel-space encrypted VPN tunnel ideal for low-overhead point-to-point cloud interconnect overlays.
 
-- **[FD.io VPP (Vector Packet Processing)](https://github.com/FDio/vpp)** [![GitHub stars](https://img.shields.io/github/stars/FDio/vpp?style=social&color=white)](https://github.com/FDio/vpp/stargazers)  
+- **[FD.io VPP (Vector Packet Processing)](https://github.com/FDio/vpp)** [![GitHub_Stars](https://img.shields.io/github/stars/FDio/vpp?style=social&color=white)](https://github.com/FDio/vpp/stargazers)  
   Ultra-high-speed user-space packet forwarding and virtual router stack built on DPDK capable of routing tens of millions of packets per second for multi-cloud transit gateways.
 
-- **[Routinator (NLnet Labs RPKI)](https://github.com/NLnetLabs/routinator)** [![GitHub stars](https://img.shields.io/github/stars/NLnetLabs/routinator?style=social&color=white)](https://github.com/NLnetLabs/routinator/stargazers)  
+- **[Routinator (NLnet Labs RPKI)](https://github.com/NLnetLabs/routinator)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/routinator?style=social&color=white)](https://github.com/NLnetLabs/routinator/stargazers)  
   Fast, memory-safe open-source RPKI Relying Party software written in Rust for cryptographically validating BGP route origins on external cloud and IXP peering sessions.
 
-- **[Peering Manager](https://github.com/peering-manager/peering-manager)** [![GitHub stars](https://img.shields.io/github/stars/peering-manager/peering-manager?style=social&color=white)](https://github.com/peering-manager/peering-manager/stargazers)  
+- **[Peering Manager](https://github.com/peering-manager/peering-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/peering-manager/peering-manager?style=social&color=white)](https://github.com/peering-manager/peering-manager/stargazers)  
   Open-source BGP session and peering management web platform automating router configurations via PeeringDB and NAPALM.
 
-- **[VyOS](https://github.com/vyos/vyos-1x)** [![GitHub stars](https://img.shields.io/github/stars/vyos/vyos-1x?style=social&color=white)](https://github.com/vyos/vyos-1x/stargazers)  
+- **[VyOS](https://github.com/vyos/vyos-1x)** [![GitHub_Stars](https://img.shields.io/github/stars/vyos/vyos-1x?style=social&color=white)](https://github.com/vyos/vyos-1x/stargazers)  
   Open-source Linux-based network operating system providing enterprise BGP routing (FRR), IPsec/WireGuard site-to-site VPNs, VRF isolation, and policy-based routing via a JunOS-style CLI.
 
 ---
